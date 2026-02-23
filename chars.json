@@ -1,0 +1,494 @@
+[
+  {
+    "char": "a",
+    "code": 97
+  },
+  {
+    "char": "b",
+    "code": 98
+  },
+  {
+    "char": "c",
+    "code": 99
+  },
+  {
+    "char": "d",
+    "code": 100
+  },
+  {
+    "char": "e",
+    "code": 101
+  },
+  {
+    "char": "f",
+    "code": 102
+  },
+  {
+    "char": "g",
+    "code": 103
+  },
+  {
+    "char": "h",
+    "code": 104
+  },
+  {
+    "char": "i",
+    "code": 105
+  },
+  {
+    "char": "j",
+    "code": 106
+  },
+  {
+    "char": "k",
+    "code": 107
+  },
+  {
+    "char": "l",
+    "code": 108
+  },
+  {
+    "char": "m",
+    "code": 109
+  },
+  {
+    "char": "n",
+    "code": 110
+  },
+  {
+    "char": "o",
+    "code": 111
+  },
+  {
+    "char": "p",
+    "code": 112
+  },
+  {
+    "char": "q",
+    "code": 113
+  },
+  {
+    "char": "r",
+    "code": 114
+  },
+  {
+    "char": "s",
+    "code": 115
+  },
+  {
+    "char": "t",
+    "code": 116
+  },
+  {
+    "char": "u",
+    "code": 117
+  },
+  {
+    "char": "v",
+    "code": 118
+  },
+  {
+    "char": "w",
+    "code": 119
+  },
+  {
+    "char": "x",
+    "code": 120
+  },
+  {
+    "char": "y",
+    "code": 121
+  },
+  {
+    "char": "z",
+    "code": 122
+  },
+  {
+    "char": " ",
+    "code": 32
+  },
+  {
+    "char": "A",
+    "code": 65
+  },
+  {
+    "char": "B",
+    "code": 66
+  },
+  {
+    "char": "C",
+    "code": 67
+  },
+  {
+    "char": "D",
+    "code": 68
+  },
+  {
+    "char": "E",
+    "code": 69
+  },
+  {
+    "char": "F",
+    "code": 70
+  },
+  {
+    "char": "G",
+    "code": 71
+  },
+  {
+    "char": "H",
+    "code": 72
+  },
+  {
+    "char": "I",
+    "code": 73
+  },
+  {
+    "char": "J",
+    "code": 74
+  },
+  {
+    "char": "K",
+    "code": 75
+  },
+  {
+    "char": "L",
+    "code": 76
+  },
+  {
+    "char": "M",
+    "code": 77
+  },
+  {
+    "char": "N",
+    "code": 78
+  },
+  {
+    "char": "O",
+    "code": 79
+  },
+  {
+    "char": "P",
+    "code": 80
+  },
+  {
+    "char": "Q",
+    "code": 81
+  },
+  {
+    "char": "R",
+    "code": 82
+  },
+  {
+    "char": "S",
+    "code": 83
+  },
+  {
+    "char": "T",
+    "code": 84
+  },
+  {
+    "char": "U",
+    "code": 85
+  },
+  {
+    "char": "V",
+    "code": 86
+  },
+  {
+    "char": "W",
+    "code": 87
+  },
+  {
+    "char": "X",
+    "code": 88
+  },
+  {
+    "char": "Y",
+    "code": 89
+  },
+  {
+    "char": "Z",
+    "code": 90
+  },
+  {
+    "char": "0",
+    "code": 48
+  },
+  {
+    "char": "1",
+    "code": 49
+  },
+  {
+    "char": "2",
+    "code": 50
+  },
+  {
+    "char": "3",
+    "code": 51
+  },
+  {
+    "char": "4",
+    "code": 52
+  },
+  {
+    "char": "5",
+    "code": 53
+  },
+  {
+    "char": "6",
+    "code": 54
+  },
+  {
+    "char": "7",
+    "code": 55
+  },
+  {
+    "char": "8",
+    "code": 56
+  },
+  {
+    "char": "9",
+    "code": 57
+  },
+  {
+    "char": "!",
+    "code": 33
+  },
+  {
+    "char": "@",
+    "code": 64
+  },
+  {
+    "char": "#",
+    "code": 35
+  },
+  {
+    "char": "$",
+    "code": 36
+  },
+  {
+    "char": "%",
+    "code": 37
+  },
+  {
+    "char": "^",
+    "code": 94
+  },
+  {
+    "char": "&",
+    "code": 38
+  },
+  {
+    "char": "*",
+    "code": 42
+  },
+  {
+    "char": "(",
+    "code": 40
+  },
+  {
+    "char": ")",
+    "code": 41
+  },
+  {
+    "char": "_",
+    "code": 95
+  },
+  {
+    "char": "+",
+    "code": 43
+  },
+  {
+    "char": ".",
+    "code": 46
+  },
+  {
+    "char": "?",
+    "code": 63
+  },
+  {
+    "char": "\"",
+    "code": 34
+  },
+  {
+    "char": "'",
+    "code": 39
+  },
+  {
+    "char": ";",
+    "code": 59
+  },
+  {
+    "char": "چ",
+    "code": 1670
+  },
+  {
+    "char": "ج",
+    "code": 1580
+  },
+  {
+    "char": "ح",
+    "code": 1581
+  },
+  {
+    "char": "خ",
+    "code": 1582
+  },
+  {
+    "char": "ه",
+    "code": 1607
+  },
+  {
+    "char": "ع",
+    "code": 1593
+  },
+  {
+    "char": "غ",
+    "code": 1594
+  },
+  {
+    "char": "ف",
+    "code": 1601
+  },
+  {
+    "char": "ق",
+    "code": 1602
+  },
+  {
+    "char": "ث",
+    "code": 1579
+  },
+  {
+    "char": "ص",
+    "code": 1589
+  },
+  {
+    "char": "ض",
+    "code": 1590
+  },
+  {
+    "char": "گ",
+    "code": 1711
+  },
+  {
+    "char": "ک",
+    "code": 1705
+  },
+  {
+    "char": "م",
+    "code": 1605
+  },
+  {
+    "char": "ن",
+    "code": 1606
+  },
+  {
+    "char": "ت",
+    "code": 1578
+  },
+  {
+    "char": "ا",
+    "code": 1575
+  },
+  {
+    "char": "ل",
+    "code": 1604
+  },
+  {
+    "char": "ب",
+    "code": 1576
+  },
+  {
+    "char": "ی",
+    "code": 1740
+  },
+  {
+    "char": "س",
+    "code": 1587
+  },
+  {
+    "char": "ش",
+    "code": 1588
+  },
+  {
+    "char": "ئ",
+    "code": 1574
+  },
+  {
+    "char": "د",
+    "code": 1583
+  },
+  {
+    "char": "ذ",
+    "code": 1584
+  },
+  {
+    "char": "ر",
+    "code": 1585
+  },
+  {
+    "char": "ز",
+    "code": 1586
+  },
+  {
+    "char": "ط",
+    "code": 1591
+  },
+  {
+    "char": "ظ",
+    "code": 1592
+  },
+  {
+    "char": "ؤ",
+    "code": 1572
+  },
+  {
+    "char": "ژ",
+    "code": 1688
+  },
+  {
+    "char": "ي",
+    "code": 1610
+  },
+  {
+    "char": "ة",
+    "code": 1577
+  },
+  {
+    "char": "ؤ",
+    "code": 1572
+  },
+  {
+    "char": "؟",
+    "code": 1567
+  },
+  {
+    "char": "پ",
+    "code": 1662
+  },
+  {
+    "char": "و",
+    "code": 1608
+  },
+  {
+    "char": "-",
+    "code": 45
+  },
+  {
+    "char": "🤣",
+    "code": 55358
+  },
+  {
+    "char": "😆",
+    "code": 55357
+  },
+  {
+    "char": "😭",
+    "code": 55357
+  },
+  {
+    "char": "😜",
+    "code": 55357
+  }
+]
